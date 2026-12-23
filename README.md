@@ -20,7 +20,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/shopify-connector.git
+git clone https://github.com/NullAITech/shopify-connector.git
 cd shopify-connector
 python3 -m pip install -e .
 
@@ -36,8 +36,8 @@ npm start    # python3 server.py --host 127.0.0.1 --port 8113
 npm run serve  # static public/ directory on port 8113
 ```
 
-- Dossier: [https://zoth.nullai.tech/tools/shopify-connector](https://zoth.nullai.tech/tools/shopify-connector)
-- Repository: [https://github.com/1nc0gn30/shopify-connector](https://github.com/1nc0gn30/shopify-connector)
+- Dossier: [https://zoth.tech/tools/shopify-connector](https://zoth.tech/tools/shopify-connector)
+- Repository: [https://github.com/NullAITech/shopify-connector](https://github.com/NullAITech/shopify-connector)
 
 ## Overview
 
@@ -151,4 +151,4 @@ Shopify Connector is free and open-source with no paywall. Optional community su
 
 MIT License — see [LICENSE](LICENSE) for full text.
 
-Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/1nc0gn30/shopify-connector).
+Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/NullAITech/shopify-connector).
